@@ -1,0 +1,91 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="primary_light">#6750A4</color>
+    <color name="primary_container_light">#EADDFF</color>
+    <color name="on_primary_light">#FFFFFF</color>
+
+    <color name="secondary_light">#625B71</color>
+    <color name="secondary_container_light">#E8DEF8</color>
+    <color name="on_secondary_light">#FFFFFF</color>
+
+    <color name="tertiary_light">#7D5260</color>
+    <color name="tertiary_container_light">#FFD8E4</color>
+    <color name="on_tertiary_light">#FFFFFF</color>
+
+    <color name="background_light">#FFFBFE</color>
+    <color name="on_background_light">#1C1B1F</color>
+    <color name="surface_light">#FFFBFE</color>
+    <color name="surface_variant_light">#E7E0EC</color>
+    <color name="on_surface_light">#1C1B1F</color>
+
+    <color name="error_light">#B3261E</color>
+    <color name="error_container_light">#F9DEDC</color>
+    <color name="on_error_light">#FFFFFF</color>
+
+    <color name="primary_dark">#D0BCFF</color>
+    <color name="primary_container_dark">#4F378B</color>
+    <color name="on_primary_dark">#371E73</color>
+
+    <color name="secondary_dark">#CCC2DC</color>
+    <color name="secondary_container_dark">#4A4458</color>
+    <color name="on_secondary_dark">#332D41</color>
+
+    <color name="tertiary_dark">#EFB8C8</color>
+    <color name="tertiary_container_dark">#633B48</color>
+    <color name="on_tertiary_dark">#492532</color>
+
+    <color name="background_dark">#1C1B1F</color>
+    <color name="on_background_dark">#E6E1E5</color>
+    <color name="surface_dark">#1C1B1F</color>
+    <color name="surface_variant_dark">#49454F</color>
+    <color name="on_surface_dark">#E6E1E5</color>
+
+    <color name="error_dark">#F2B8B5</color>
+    <color name="error_container_dark">#8C1D18</color>
+    <color name="on_error_dark">#601410</color>
+
+    <color name="primary">@color/primary_light</color>
+    <color name="primary_container">@color/primary_container_light</color>
+    <color name="on_primary">@color/on_primary_light</color>
+
+    <color name="secondary">@color/secondary_light</color>
+    <color name="secondary_container">@color/secondary_container_light</color>
+    <color name="on_secondary">@color/on_secondary_light</color>
+
+    <color name="tertiary">@color/tertiary_light</color>
+    <color name="tertiary_container">@color/tertiary_container_light</color>
+    <color name="on_tertiary">@color/on_tertiary_light</color>
+
+    <color name="background">@color/background_light</color>
+    <color name="on_background">@color/on_background_light</color>
+    <color name="surface">@color/surface_light</color>
+    <color name="surface_variant">@color/surface_variant_light</color>
+    <color name="on_surface">@color/on_surface_light</color>
+
+    <color name="error">@color/error_light</color>
+    <color name="error_container">@color/error_container_light</color>
+    <color name="on_error">@color/on_error_light</color>
+
+    <color name="colorPrimary">@color/primary</color>
+    <color name="colorPrimaryDark">#2980b9</color>
+    <color name="colorAccent">#2ecc71</color>
+
+    <color name="light_background">#f8f9fa</color>
+    <color name="light_surface">#ffffff</color>
+    <color name="light_on_background">#2c3e50</color>
+    <color name="light_on_surface">#7f8c8d</color>
+
+    <color name="dark_background">#121212</color>
+    <color name="dark_surface">#1e1e1e</color>
+    <color name="dark_on_background">#ffffff</color>
+    <color name="dark_on_surface">#b0b0b0</color>
+
+    <color name="accent_green">#4CAF50</color>
+    <color name="accent_red">#F44336</color>
+    <color name="accent_yellow">#FFC107</color>
+    <color name="accent_blue">#2196F3</color>
+
+    <color name="transparent">#00000000</color>
+    <color name="semi_transparent_black">#80000000</color>
+    <color name="semi_transparent_white">#80FFFFFF</color>
+</resources>
